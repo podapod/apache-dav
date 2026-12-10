@@ -1,5 +1,5 @@
-[aguslr/docker-apache-dav][1]
-=============================
+[podapod/apache-dav][1]
+=======================
 
 [![docker-pulls](https://img.shields.io/docker/pulls/aguslr/apache-dav)](https://hub.docker.com/r/aguslr/apache-dav) [![image-size](https://img.shields.io/docker/image-size/aguslr/apache-dav/latest)](https://hub.docker.com/r/aguslr/apache-dav)
 
@@ -70,14 +70,14 @@ Instead of pulling the image from a remote repository, you can build it locally:
 
 1. Clone the repository:
 
-       git clone https://github.com/aguslr/docker-apache-dav.git
+       git clone https://github.com/podapod/apache-dav.git
 
 2. Change into the newly created directory and use `docker-compose` to build and
    launch the container:
 
-       cd docker-apache-dav && docker-compose up --build -d
+       cd apache-dav && docker-compose up --build -d
 
 
-[1]: https://github.com/aguslr/docker-apache-dav
+[1]: https://github.com/podapod/apache-dav
 [2]: https://httpd.apache.org/
 [3]: https://en.wikipedia.org/wiki/WebDAV
